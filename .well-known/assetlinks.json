@@ -1,1 +1,14 @@
-
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.iranibabak1987.twa",
+      "sha256_cert_fingerprints": [
+        "C3:08:04:FD:5D:4A:EF:3E:D2:56:DD:1A:E7:74:4D:38:0F:F7:D9:90:E4:E1:60:C7:8D:B5:09:33:05:9C:DE:A6"
+      ]
+    }
+  }
+]
